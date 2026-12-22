@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+venv/
+models/
+.keras
+*.pyc
+.ipynb_checkpoints/
